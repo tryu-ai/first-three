@@ -1,0 +1,79 @@
+{
+  "basket": {
+    "key": "videos/observation.images.top/chunk-000/file-106.mp4",
+    "repo": "armnetbench_v01_lerobot_so101",
+    "rev": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "sha256": "0273c8d125746f813dfb3bbd382e26a03e36293664ac6bbbcfc3e339559e2aca",
+    "size": 181218263
+  },
+  "candle": {
+    "key": "videos/observation.images.top/chunk-000/file-020.mp4",
+    "repo": "armnetbench_v01_lerobot_bimanual_so101",
+    "rev": "c4841758bd3fd8a7144105930c16c9aa2b4e6920",
+    "sha256": "5426fea3363ec492c6732dc5b6a2d291396dbc3e648ef3e7c7199a99e3820493",
+    "size": 204766219
+  },
+  "door": {
+    "key": "videos/observation.images.top/chunk-000/file-098.mp4",
+    "repo": "armnetbench_v01_lerobot_bimanual_so101",
+    "rev": "c4841758bd3fd8a7144105930c16c9aa2b4e6920",
+    "sha256": "547b41e03889a5a92ecd4ed1eebdb42ed7403e05b417926125606772824e3c90",
+    "size": 205024970
+  },
+  "fold": {
+    "key": "videos/observation.images.top/chunk-000/file-055.mp4",
+    "repo": "armnetbench_v01_lerobot_bimanual_so101",
+    "rev": "c4841758bd3fd8a7144105930c16c9aa2b4e6920",
+    "sha256": "6f3dd81467e57d7062f0e0024f42e7b392f986ee01c021d125dbd2b5e4f541d3",
+    "size": 206086046
+  },
+  "insert": {
+    "key": "videos/observation.images.top/chunk-000/file-055.mp4",
+    "repo": "armnetbench_v01_lerobot_so101",
+    "rev": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "sha256": "2615b7ded068f5f768a1ce34b25b25b20d076b367d4f2e9afe1f28538ffe4db1",
+    "size": 196644518
+  },
+  "remove": {
+    "key": "videos/observation.images.top/chunk-000/file-070.mp4",
+    "repo": "armnetbench_v01_lerobot_so101",
+    "rev": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "sha256": "c6a82e47e74297d9b75fbfaaf1ee37e48662c46b0f63e1f056f3a7d888f3be6b",
+    "size": 205186298
+  },
+  "ring": {
+    "key": "videos/observation.images.top/chunk-000/file-009.mp4",
+    "repo": "armnetbench_v01_lerobot_so101",
+    "rev": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "sha256": "16e9c521aa17e4aec1c1a5fb239fc8e898fb058ea39858c151ec7575fefbd41d",
+    "size": 203466091
+  },
+  "shelf": {
+    "key": "videos/observation.images.top/chunk-000/file-101.mp4",
+    "repo": "armnetbench_v01_lerobot_so101",
+    "rev": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "sha256": "19e2283c6ad6175a1aa727e71a8ab3ac44002318830f3e7f2a55df0d88c9a24a",
+    "size": 152831472
+  },
+  "stack": {
+    "key": "videos/observation.images.top/chunk-000/file-026.mp4",
+    "repo": "armnetbench_v01_lerobot_so101",
+    "rev": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "sha256": "d4cc69de2aca01e5e991c25e69c86c10c7dce606793b5f3b5c00e59a9e8e00c3",
+    "size": 206565418
+  },
+  "transfer": {
+    "key": "videos/observation.images.top/chunk-000/file-049.mp4",
+    "repo": "armnetbench_v01_lerobot_bimanual_so101",
+    "rev": "c4841758bd3fd8a7144105930c16c9aa2b4e6920",
+    "sha256": "2debb76f9bb2df546bd62ef6d0a27d6a53064b3375d4a559091ce1ef9aeaa6b8",
+    "size": 144351814
+  },
+  "unclip": {
+    "key": "videos/observation.images.top/chunk-000/file-164.mp4",
+    "repo": "armnetbench_v01_lerobot_so101",
+    "rev": "1db69c82b589c7172ee31a6b8f7ef58d1fc2c663",
+    "sha256": "84ee0b0900e68945fdaacd0ac92df6ce234bc64d426e6dc455a76acd1a3a777c",
+    "size": 169245938
+  }
+}

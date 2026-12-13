@@ -1,0 +1,17 @@
+First Three
+Independent research and educational application, 2026. AI-assisted design, implementation, analysis and writing.
+Distributed under Apache License 2.0. This application is not affiliated with or endorsed by the data authors, hardware vendors or policy teams.
+
+ArmnetBench v0.1, by Armnet. Praveen Selvaraj, Lorenzo Uttini and Ville Kuosmanen.
+Benchmark: https://arxiv.org/abs/2607.24481
+Release: https://arxiv.org/abs/2611.03168
+Single-arm source: https://huggingface.co/datasets/armnet/armnetbench_v01_lerobot_so101/tree/1db69c82b589c7172ee31a6b8f7ef58d1fc2c663
+Dual-arm source: https://huggingface.co/datasets/armnet/armnetbench_v01_lerobot_bimanual_so101/tree/c4841758bd3fd8a7144105930c16c9aa2b4e6920
+Dataset cards declare Apache-2.0. See LICENSE.
+
+Changes to source materials
+- media/*-p.mp4 are muted, downscaled, H.264-encoded excerpts showing the first 60 overhead camera frames of selected trials. Poster JPEGs show the opening frame.
+- media/*-q.mp4 are independently time-compressed resamplings of the rest of those trials. The ends shown at five seconds are not speed measurements.
+- media/manifest.json links the edited clips to their original episode and frame offsets. src/cameras.json identifies source video hashes and revisions. No original complete video file or model weights are bundled.
+- Task descriptions were shortened and translated, teleoperation demonstrations removed, and outcome labels mapped to strict binary success. The numerical results are locally computed. Source outcomes are not relabeled based on the display.
+- Any incidental markings in the original captures belong to their respective owners. No trademark rights are granted.

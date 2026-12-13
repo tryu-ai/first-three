@@ -1,0 +1,134 @@
+{
+ "both": {
+  "all_pairs": 775008,
+  "all_pool": 0.42156726992435045,
+  "cross": 0.4783694181947467,
+  "eligible_cells": 51,
+  "eligible_pool": 0.4791511829555308,
+  "eligible_rows": 1844,
+  "matched": 0.5244759319914071,
+  "weighted": 0.5257885262581201,
+  "within_pairs": 12777
+ },
+ "family": {
+  "all_pairs": 775008,
+  "all_pool": 0.5931763686379854,
+  "cross": 0.5876761769070006,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5862307227796358,
+  "eligible_rows": 1844,
+  "matched": 0.5,
+  "weighted": 0.5,
+  "within_pairs": 12777
+ },
+ "frame": {
+  "all_pairs": 775008,
+  "all_pool": 0.5419984122368536,
+  "cross": 0.6027372279532058,
+  "eligible_cells": 51,
+  "eligible_pool": 0.6019060448408274,
+  "eligible_rows": 1844,
+  "matched": 0.5258714061300276,
+  "weighted": 0.552320576035063,
+  "within_pairs": 12777
+ },
+ "interleave": {
+  "all_pairs": 775008,
+  "all_pool": 0.8169687570676231,
+  "cross": 0.7361692190425212,
+  "eligible_cells": 51,
+  "eligible_pool": 0.7336866200090838,
+  "eligible_rows": 1844,
+  "matched": 0.5543716616110139,
+  "weighted": 0.585583470298192,
+  "within_pairs": 12777
+ },
+ "newFamily": {
+  "all_pairs": 775008,
+  "all_pool": 0.6270181669643723,
+  "cross": 0.5938685254207714,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5934158099013171,
+  "eligible_rows": 1844,
+  "matched": 0.5411699395592005,
+  "weighted": 0.5664083900759177,
+  "within_pairs": 12777
+ },
+ "primary": {
+  "all_pairs": 775008,
+  "all_pool": 0.5068114577419608,
+  "cross": 0.5705934290261089,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5704637887608902,
+  "eligible_rows": 1844,
+  "matched": 0.5546232104454104,
+  "weighted": 0.5627299052985834,
+  "within_pairs": 12777
+ },
+ "second": {
+  "all_pairs": 775008,
+  "all_pool": 0.513314824815261,
+  "cross": 0.5754803989866589,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5746650357157603,
+  "eligible_rows": 1844,
+  "matched": 0.5172052398985955,
+  "weighted": 0.526023323158801,
+  "within_pairs": 12777
+ },
+ "shuffle1214": {
+  "all_pairs": 775008,
+  "all_pool": 0.4939535763903313,
+  "cross": 0.5400003411039436,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5392344337090714,
+  "eligible_rows": 1844,
+  "matched": 0.5049109299079261,
+  "weighted": 0.49354308523127494,
+  "within_pairs": 12777
+ },
+ "shuffle1215": {
+  "all_pairs": 775008,
+  "all_pool": 0.48252075861846144,
+  "cross": 0.5409698634665869,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5406460320409596,
+  "eligible_rows": 1844,
+  "matched": 0.5165867543996102,
+  "weighted": 0.5213273851451827,
+  "within_pairs": 12777
+ },
+ "shuffle1216": {
+  "all_pairs": 775008,
+  "all_pool": 0.47435808674540864,
+  "cross": 0.5456010054694705,
+  "eligible_cells": 51,
+  "eligible_pool": 0.545175017548206,
+  "eligible_rows": 1844,
+  "matched": 0.5195341553288176,
+  "weighted": 0.5197620724739767,
+  "within_pairs": 12777
+ },
+ "shuffle1217": {
+  "all_pairs": 775008,
+  "all_pool": 0.4808470300982659,
+  "cross": 0.5416166490210973,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5409518353358933,
+  "eligible_rows": 1844,
+  "matched": 0.5086151340554983,
+  "weighted": 0.501291382953745,
+  "within_pairs": 12777
+ },
+ "shuffle1218": {
+  "all_pairs": 775008,
+  "all_pool": 0.49445725270819774,
+  "cross": 0.5577259387246124,
+  "eligible_cells": 51,
+  "eligible_pool": 0.5572226351211859,
+  "eligible_rows": 1844,
+  "matched": 0.5149997796589253,
+  "weighted": 0.5271973076622055,
+  "within_pairs": 12777
+ }
+}

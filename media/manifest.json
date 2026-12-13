@@ -1,0 +1,288 @@
+[
+  [
+    {
+      "ending": "35f10ae05b5cd7b3817c48c63c4416f964177ee43c9a5dd47d5e142425693ff9",
+      "episode": 1003,
+      "key": "2-1003",
+      "length": 550,
+      "opening": "95ce6844df8921acc31cad6550dfa11b5443a8696ce11b1d1132ad7d92f40b46",
+      "outcome": "failure",
+      "policy": "smolvla",
+      "poster": "28a5e06e7eb5ce36ffdb521dff1272079ebab2b53f5c850f71f35c4d4eb9dd36",
+      "start": 6311,
+      "task": "door"
+    },
+    {
+      "ending": "6f9286bc05f224b3752e12aa2e9df7eff7fdf0d15b3d3fa6b898a51989bcbbb8",
+      "episode": 989,
+      "key": "2-0989",
+      "length": 176,
+      "opening": "2acd13a94191d27bb4d724ede7b9ea508a051397c18160e361ceafbac779072e",
+      "outcome": "successful",
+      "policy": "smolvla",
+      "poster": "8b611512a97b08c7c8d34bd04ac7b651b30c6ba33925d51e2a68d30985966097",
+      "start": 0,
+      "task": "door"
+    }
+  ],
+  [
+    {
+      "ending": "4f592ad808b9d483160831c8199a7a12a8f95e8d6982951b03400336a0d2ff43",
+      "episode": 579,
+      "key": "2-0579",
+      "length": 911,
+      "opening": "25778ae31eaa4fc345c20db0456eef2a96b6cd1e81ca361e6b15e5b52c9f0ace",
+      "outcome": "failure",
+      "policy": "diffusion",
+      "poster": "0444c8eab68b97c93e8f98beac529f30ab9e0363fc5b562252f46c8363fe7810",
+      "start": 0,
+      "task": "fold"
+    },
+    {
+      "ending": "4bb5db84ea1d07ebc61e952a7e5e572bbec42dc9d06ee085e928d8339b47a8ce",
+      "episode": 583,
+      "key": "2-0583",
+      "length": 660,
+      "opening": "6e2fe47bab452e89b075c4a3f0f35da57f6a1cb99fa5f52a98d6b7a86e02c1c0",
+      "outcome": "successful",
+      "policy": "diffusion",
+      "poster": "70c97984f23699e07f9066140bf667edc35040ff8ce91281dea68274cc5cdbbb",
+      "start": 2680,
+      "task": "fold"
+    }
+  ],
+  [
+    {
+      "ending": "eaac46bd6c92faf2165b706fabdbf27768c9c9d6a2c38ad4db8c0ae440a66c19",
+      "episode": 514,
+      "key": "2-0514",
+      "length": 977,
+      "opening": "8ab594107e21eb06f7e9d50d21778fe630c9226b445e2dcf5c96d70155fa80fc",
+      "outcome": "failure",
+      "policy": "pi0.5",
+      "poster": "a512087438e8b6e5befc12e115da6e2f2484f3f7015370d65b7a29caf194f97a",
+      "start": 5828,
+      "task": "transfer"
+    },
+    {
+      "ending": "483a3515509d6dbe9d94ea2ae55f19d8588aae80354c681109fad57ac93616de",
+      "episode": 512,
+      "key": "2-0512",
+      "length": 375,
+      "opening": "edba8fb10f71de871a735f47a04731c489d1ca9b3b384ad088e15d4299e3d862",
+      "outcome": "successful",
+      "policy": "pi0.5",
+      "poster": "c7ddb0dc8ce1ab176783286f4ad69a1e25c983cf5d3c64bbe6e11532b8a3f82b",
+      "start": 4466,
+      "task": "transfer"
+    }
+  ],
+  [
+    {
+      "ending": "3774b868b7a8d54e7aa2421ae67e16451d9351dfcaf45df2deb31cf3564d5344",
+      "episode": 160,
+      "key": "1-0160",
+      "length": 239,
+      "opening": "b5f4b8ff49fe515e22bf1f94879a8eeee3207849ba5b03ee276d35dd107a0a5b",
+      "outcome": "successful",
+      "policy": "molmoact2",
+      "poster": "3b9ef0233f8371e705cba6afeb17afe0fd56c6a8185833f9ba1d0305f702e3e1",
+      "start": 10753,
+      "task": "ring"
+    },
+    {
+      "ending": "487d7af6773ab2b0fcab9e160aa689ca0944077cc8e463cbed65af7ad1953613",
+      "episode": 150,
+      "key": "1-0150",
+      "length": 447,
+      "opening": "691f1da97fea23e94df5f7f8383a2473c213f3f52d5d02e24383c807177eb59d",
+      "outcome": "failure",
+      "policy": "molmoact2",
+      "poster": "d32cbf0c036065e54cf9dc6a92fee844dd7a7e4d0515317c9fac07d848f681e0",
+      "start": 6208,
+      "task": "ring"
+    }
+  ],
+  [
+    {
+      "ending": "14898e73ca629f93b99bc875e329f2bcce44c24d56dd819f7cd8e8e3fa8fc1b9",
+      "episode": 442,
+      "key": "1-0442",
+      "length": 412,
+      "opening": "61236f5ecb003caf09dbd585027087fb34145180dba9f6825f1d17f787546d4c",
+      "outcome": "failure",
+      "policy": "molmoact2",
+      "poster": "ae115ca0e77815986d18e292a603159755e431870f7e576893403eba9a1f5490",
+      "start": 852,
+      "task": "stack"
+    },
+    {
+      "ending": "f3fac1a006ba132c57863a7c46abebd85721668dbb368f2b32e6b25858961c62",
+      "episode": 466,
+      "key": "1-0466",
+      "length": 451,
+      "opening": "bc66f7507b9b07feafe98b13e4f53415a420bb22d3b059acb53a0f9687cceb23",
+      "outcome": "successful",
+      "policy": "molmoact2",
+      "poster": "b8914426a19472ef78ab6bf1e5c1bec46f0b17ca2220a5c7f077c7e968012ee3",
+      "start": 11562,
+      "task": "stack"
+    }
+  ],
+  [
+    {
+      "ending": "34e4f70d9912cab4dc6aadb9989579e0364114f45974a1af4591b7ee08cd85fd",
+      "episode": 1485,
+      "key": "1-1485",
+      "length": 365,
+      "opening": "e48789a4cde5cbcfb9397abaa85d6e0490ada3d7b53ecb6f4bd2fa8c1a5407b2",
+      "outcome": "failure",
+      "policy": "grootn1.7",
+      "poster": "69c55dc231fb2a4f250bef3c9c744be0ea3840e01493314d87f563bc60ebfa8f",
+      "start": 7058,
+      "task": "shelf"
+    },
+    {
+      "ending": "f4ad5aca632aa28b6dfc517660bdd9fd660cbfd41911a23e0e98a3f5b1debac7",
+      "episode": 1463,
+      "key": "1-1463",
+      "length": 160,
+      "opening": "72f13512426ec7e0f2f891cdb5faa9140d8838e69a9c643db5481b7c195433e4",
+      "outcome": "successful",
+      "policy": "grootn1.7",
+      "poster": "e3356e9eee75241a6221ecef8c28e05ef52a6fc9bf32ef05cd7cd0e6e31e8ce4",
+      "start": 645,
+      "task": "shelf"
+    }
+  ],
+  [
+    {
+      "ending": "bccc8ba8bbe8c1ca45f3eb849db2734d491c60c2540026327d5b59204dab645e",
+      "episode": 1627,
+      "key": "1-1627",
+      "length": 437,
+      "opening": "f1611db63f77f0e3a8a2ac2d07ca7d16c772ea1fe90c2e5e41a13f7bf609826a",
+      "outcome": "failure",
+      "policy": "diffusion",
+      "poster": "bdc9a51bd9eeffdc880269755656a1c217f15f7290cce83322f3c7a1f37047b0",
+      "start": 9151,
+      "task": "basket"
+    },
+    {
+      "ending": "0253db2db2c1299775e81556ee1318694eaa9e1d12729e829c5f6453de088e3b",
+      "episode": 1626,
+      "key": "1-1626",
+      "length": 175,
+      "opening": "8234338d410f5e8c0f95bfa774c5de02fe61d92a72ed6cfb636dc696ec022bbc",
+      "outcome": "successful",
+      "policy": "diffusion",
+      "poster": "01fefb2a0bbaab6bb2e4f181f11bd2354f214cdb93ef6ed3a9ead7611847ef62",
+      "start": 8976,
+      "task": "basket"
+    }
+  ],
+  [
+    {
+      "ending": "18aa9a55ae12adfdae923c63d40e96901f18fa02ccd0ad779a9f8c9db099c9ec",
+      "episode": 2261,
+      "key": "1-2261",
+      "length": 487,
+      "opening": "9259bee57cb8ea260dfe11bd097cc9483a9fc3952685fbbec6617a8287e992da",
+      "outcome": "failure",
+      "policy": "act",
+      "poster": "a80ea79260ff020730da16f6d3e58a1f6916e1c47fca5133a667e24857d6a91f",
+      "start": 5393,
+      "task": "unclip"
+    },
+    {
+      "ending": "b4fec85e118f60a703026da0afe1f8daa1519b7d038d76cbb808dfd21f767932",
+      "episode": 2250,
+      "key": "1-2250",
+      "length": 179,
+      "opening": "2e4bd74bc05d5defe9548ae5c649e773b9fcca1db3f517b6c133e15dc195b6fe",
+      "outcome": "successful",
+      "policy": "act",
+      "poster": "7a3a4da93696533d3d5794cffd1a4ed1a54031c200cbb5943b48a11b53175263",
+      "start": 1876,
+      "task": "unclip"
+    }
+  ],
+  [
+    {
+      "ending": "afbd35dbb4eede14a061326f713335105fcb0d65a17c69290edec274c0752f35",
+      "episode": 1058,
+      "key": "1-1058",
+      "length": 547,
+      "opening": "b53351fd24c77e242a77e84e7f8c410033475d729a87a47f849f43c03882b37d",
+      "outcome": "failure",
+      "policy": "molmoact2",
+      "poster": "6836398dc7f9a62402f0b5c4265b6f522163c0ab4b1a8da1ec3d24666a1948f0",
+      "start": 3995,
+      "task": "remove"
+    },
+    {
+      "ending": "910b7b9855780ee6119b6e479cc30c8fa52d7c73c2cff244e17bda0d5133212f",
+      "episode": 1059,
+      "key": "1-1059",
+      "length": 510,
+      "opening": "94392267328e71aabaf5a66a3f17ee6bf7f669715beef4c35325a4b3abb1ea53",
+      "outcome": "successful",
+      "policy": "molmoact2",
+      "poster": "e81bcf505fb523384195de7db425f86e0b98ab8e3182b88326406c8afb57eb46",
+      "start": 4542,
+      "task": "remove"
+    }
+  ],
+  [
+    {
+      "ending": "a40b085c6353cc24db3b344f10f9fc5645f8cb271ca1b1b35b9c710ba7cdfcc8",
+      "episode": 864,
+      "key": "1-0864",
+      "length": 288,
+      "opening": "b4caa03f396d18d41b66f545ff7b2c225bf6a90580df83abcb8d9779474c5d82",
+      "outcome": "failure",
+      "policy": "pi0",
+      "poster": "dcfb805062950874201f5a6f26d98102575cb4e74d3f2c70fb979e30190fa29b",
+      "start": 7233,
+      "task": "insert"
+    },
+    {
+      "ending": "d4ff232cc46f3cf4908ac412e15426b347ced2326f6fb3b21b018307cd7b7bb3",
+      "episode": 852,
+      "key": "1-0852",
+      "length": 260,
+      "opening": "1ec89c82b7a4f2ddaaac74d5627a14d4b83d49c72454f42bbe0f537f6d4669bf",
+      "outcome": "successful",
+      "policy": "pi0",
+      "poster": "326e54ed72825355fa9bf691215207d2bdb009d2be191e0268440624b54e149e",
+      "start": 1130,
+      "task": "insert"
+    }
+  ],
+  [
+    {
+      "ending": "218761bdbf927f28f74040d880af5ff7c10f63d187a38492ef4c7a114f16be3f",
+      "episode": 200,
+      "key": "2-0200",
+      "length": 438,
+      "opening": "bc8418d2fef59f07f7911ecc6333f22466ae0c9cb08c8eeb324521e6894f48f3",
+      "outcome": "successful",
+      "policy": "pi0",
+      "poster": "17ebbec5bbdc600148d59509cb567d4792f6b250e41dce388b828da5af00d463",
+      "start": 4772,
+      "task": "candle"
+    },
+    {
+      "ending": "5c9ae71e86d8300e8c10fbbb96b1630edf16cfb598c471088326b212f1c4b0d4",
+      "episode": 197,
+      "key": "2-0197",
+      "length": 1054,
+      "opening": "139bc875a2867e0fc9f9f7348e03b51f9ef5005983eb7ab479cbcf98c0f96df2",
+      "outcome": "failure",
+      "policy": "pi0",
+      "poster": "74e7fdc7a8d09cc5c13f72d130e5bef5b5b09863e06da19d6e9cfad4935b4614",
+      "start": 1477,
+      "task": "candle"
+    }
+  ]
+]

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Two real attempts. Just three seconds to pick the winner. Then check how well your own model ranks like-for-like trials.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file: data: blob:; img-src 'self' data: blob: file:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>First Three · Robot replay challenge</title><style>__CSS__</style></head>
+<body><header><div class="wrap top"><a class="logo" id="home" href="#play" aria-label="First Three"><i></i>first three<span> / s</span></a><nav><button id="quiz" class="active" data-z="三秒盲测">Challenge</button><button id="audit" data-z="检测我的预测">Test scores</button><button id="lang">中文</button></nav></div></header>
+<main class="wrap">
+<section id="play">
+ <div class="row splash"><div><p class="eyebrow" data-z="真机录像　 /　开头三秒">REAL FOOTAGE　 /　THE FIRST 3 SECONDS</p><h1 data-z="哪一次能成功？">Which run will succeed?</h1>
+ <p class="sub" data-z="同任务、同策略版本，两次尝试仅一次成功。">Same task and policy checkpoint. Only one of the two attempts succeeds.</p></div>
+ <div id="scores"><div><small data-z="答对">YOUR HITS</small><strong id="hits">0</strong></div><div><small data-z="已答">PLAYED</small><strong id="answered">0</strong><span> / 11</span></div></div></div>
+ <div id="track"></div>
+ <div class="row taskRow"><div><span id="idx"></span><strong id="goal"></strong></div><span class="caps" id="family"></span></div>
+ <div class="duo">
+  <article class="panel" id="A"><div class="screen"><video muted playsinline disablepictureinpicture preload="auto" aria-label="Trial A"></video><span class="badge">A</span><span class="speed"></span></div><button class="pick" data-i="0"></button></article>
+  <article class="panel" id="B"><div class="screen"><video muted playsinline disablepictureinpicture preload="auto" aria-label="Trial B"></video><span class="badge">B</span><span class="speed"></span></div><button class="pick" data-i="1"></button></article>
+ </div>
+ <div class="row command"><div class="btns"><button id="watch" class="secondary"></button><button id="suffix" class="secondary" hidden></button></div><span id="state" role="status"></span><button id="next" class="cta" hidden></button></div>
+ <div id="hint" class="small"></div>
+ <div id="result" hidden><div class="row"><div><p class="eyebrow" data-z="本局结果　 /　仅供体验">THIS ROUND　 /　FOR FUN</p><h2 id="final"></h2><p id="compare"></p></div><div class="btns"><button class="cta" id="card" data-z="保存成绩卡">Save scorecard</button><button class="secondary" id="restart" data-z="再来一局">Play again</button></div></div><div id="list"></div></div>
+ <details id="why"><summary data-z="你看录像，模型看什么？">You see the video. What does the model see?</summary>
+ <p data-z="模型只读取公开记录最初 60 帧的关节值与指令，不看画面或任务名。每道题使用没见过这类任务的模型。两者获得的信息不同，这不是人机能力排名。">The classifier reads the first 60 frames of logged joints and commands. It sees no images or task names. Its training excludes the entire task. You and the classifier get different inputs, so this is not a human–machine ranking.</p>
+ <p data-z="开头三秒原速播放，选择后把每段剩余动作分别压缩到五秒，请勿比较播放速度。判断采用原始记录的严格成功标签，部分动作可能被遮挡。模型分数只反映排序。题目从有正反例的 11 个任务中预先抽取，每题在同一视频文件、同一策略版本内配对。测验结果只保留在当前页面。">Openings are three seconds at normal speed. Each remaining sequence is condensed separately into five seconds. Do not compare their speeds. Original labels decide the outcome, even when the view is occluded. Pairs were sampled before scoring, one per eligible task, within the same video file and checkpoint. Answers stay in this page.</p>
+ <button class="secondary" id="explain" data-z="查看 3,118 次实验和自己的预测 →">See all 3,118 runs and check your scores →</button></details>
+</section>
+<section id="lab" hidden>
+ <p class="eyebrow" data-z="比较对象会改变结论">THE COMPARISON CHANGES THE ANSWER</p>
+ <h1 data-z="真能分清成败吗？">Can your scores tell outcomes apart?</h1>
+ <p class="sub" data-z="用同一批分数比较两种算法。看混合排序有多好，再限制为同任务、同策略家族内比较。">Compare the same forecasts pooled together and within the same task and policy family.</p>
+ <div id="filters" class="btns">
+ <button data-key="interleave" data-z="组内交错划分">Interleaved</button><button data-key="primary" data-z="未见任务">Unseen task</button><button data-key="both" data-z="未见任务与策略">Both unseen</button><button data-key="family" data-z="仅策略基准">Family only</button><button data-key="upload" data-z="导入我的数据">My CSV</button></div>
+ <form id="inbox" hidden><label data-z="只用匿名数字和标签。每行一次尝试，成功填 1，失败填 0，分数越高越可能成功。">One anonymous trial per row. Use 1 for success and 0 otherwise. Higher scores rank success higher.</label><textarea id="csv" spellcheck="false" rows="6" autocomplete="off" autocorrect="off" aria-label="CSV"></textarea>
+ <div class="btns"><button type="button" id="fileBtn" data-z="打开 CSV">Open CSV</button><input id="file" type="file" accept=".csv,.tsv,text/csv" hidden><button type="button" id="example" data-z="载入示例">Example</button><button type="button" id="apply" class="cta" data-z="检查">Calculate</button><button type="button" id="clear" data-z="清空">Clear</button></div><p id="msg" role="alert"></p>
+ <div class="small" data-z="仅接受 UTF-8、固定表头、半角逗号或制表符，2 至 50,000 行。标签以文字或数字开头，最多 60 字符，不含引号。无网络上传，不要输入身份信息。">UTF-8, exact header, comma or tab delimiters, 2–50,000 rows. Use short unquoted labels starting with a letter or number, up to 60 characters. Local processing. Exclude identities.</div></form>
+ <div class="row scope"><span id="design"></span><label><span data-z="每组正反例各至少">Min per class</span> <select id="min"><option>1</option><option>3</option><option selected>5</option><option>10</option></select></label></div>
+ <div id="numbers">
+  <div class="stats"><div><small data-z="混合 AUC">POOLED AUC</small><b id="pooled"></b><div id="pNote"></div></div>
+  <div><small data-z="组内等权 AUC">MATCHED AUC</small><b id="matched"></b><div id="mNote"></div></div>
+  <div><small data-z="可在组内比较的配对占比">WITHIN-GROUP PAIRS</small><b id="ratio"></b><div id="rNote"></div></div></div>
+  <div id="pairLine"></div><p id="interpret"></p>
+  <details open><summary data-z="这些数怎么读">How to read this</summary>
+   <p id="math"></p><p id="coverage"></p>
+   <p data-z="系统对每组一成一败的尝试配对，成功排在前面记 1，平分记 0.5。混合 AUC 也比较不同组。组内等权 AUC 给每个合格组一票。很多配对复用了相同记录，不代表有那么多独立样本。">A success ranked above a failure earns 1. Ties earn 0.5. Pooled AUC also compares across groups. Matched AUC gives each eligible group an equal vote. Many comparisons reuse the same attempts.</p>
+  </details>
+  <details><summary id="cellsCaption"></summary><div class="table"><table><thead><tr><th data-z="任务">Task</th><th data-z="策略">Policy</th><th data-z="成功">Hits</th><th data-z="其余">Other</th><th>AUC</th></tr></thead><tbody id="cells"></tbody></table></div></details>
+  <div class="btns"><button id="save" class="secondary" data-z="导出汇总报告">Save summary</button><button id="template" class="secondary" data-z="下载真实预测示例">Get example scores</button></div>
+ </div>
+ <p class="small" data-z="不能保证输入没有标签泄漏、重复、分布漂移或偏差。本实验没有错误起始时间，无法验证提前预警效果或干预价值。">This cannot rule out leakage, duplicates, bias or distribution shift. The study has no failure onset labels. It cannot establish early warning or intervention value.</p>
+</section>
+</main>
+<footer class="wrap"><div><span data-z="独立实验　·　公开录像经剪辑和缩放　·　AI 辅助制作">Independent study · Trimmed and resized clips · AI assisted</span><br><a href="https://arxiv.org/abs/2611.03168" target="_blank" rel="noreferrer">ArmnetBench v0.1</a> · <a href="NOTICE" target="_blank" rel="noreferrer" data-z="来源与改动">Attribution</a> · <a href="README.md" target="_blank" rel="noreferrer" data-z="复现实验">Methods</a></div><span id="keys" data-z="键盘 A / B 选择　空格重播">A / B choose　 Space replays</span></footer>
+<script>const FT=__DATA__;
+__METRICS__
+__APP__
+</script></body></html>
