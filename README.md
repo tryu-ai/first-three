@@ -1,5 +1,7 @@
 # First Three
 
+**[Play 11 rounds ↗](https://tryu-ai.github.io/first-three/#en)** · [中文体验](https://tryu-ai.github.io/first-three/#zh) · [Check your own scores](https://tryu-ai.github.io/first-three/#lab-en)
+
 **Two real robot attempts. Watch the first three seconds. Pick the one that succeeds.** Then check how well your own scores rank like-for-like trials.
 
 [中文](README.zh.md) · [Open locally](index.html) · [How the study works](STUDY.md) · [Scores](results/forecasts.json) · [Reuse and credits](NOTICE)
@@ -37,3 +39,7 @@ The primary experiment excludes each entire task from training. Matched AUC is *
 - To report a discrepancy, share a minimal synthetic example, expected aggregation and observed value. Please do not post private logs, identities, customer environments or proprietary video.
 
 Footage and outcomes come from the [ArmnetBench v0.1 public release](https://arxiv.org/abs/2611.03168). Clips were trimmed, resized and re-encoded. Independent work. [License](LICENSE) · [Source snapshots and modifications](NOTICE).
+
+## Feedback
+
+Which comparison would your own evaluation need? Report a public example in an issue. Keep raw trials, names and private metrics out of the issue. [Project issues](https://github.com/tryu-ai/first-three/issues)

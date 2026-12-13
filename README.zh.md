@@ -1,5 +1,7 @@
 # 前三秒
 
+**[玩 11 轮盲猜 ↗](https://tryu-ai.github.io/first-three/#zh)** · [English demo](https://tryu-ai.github.io/first-three/#en) · [用自己的分数复算](https://tryu-ai.github.io/first-three/#lab-zh)
+
 **同一台面任务，同一个策略版本。看两段真机录像的前三秒，猜哪一次最终成功。**
 
 [English](README.md) · [打开页面](index.html) · [方法和限制](STUDY.md) · [实验前的本地方案](protocol.md) · [来源和改动](NOTICE)
@@ -19,3 +21,7 @@
 页面不上传、不持久保存答题和导入数据，导出汇总不带任务名和逐条分数。请勿提交机密或身份信息。技术排查只需要一份能重现问题的合成数据。
 
 [上游数据与录像](https://arxiv.org/abs/2611.03168)来自 Armnet。这里完成片段剪辑、实验、交互和核验。AI 参与本项目。第三方不为本项目背书。[许可证](LICENSE) · [具体出处](NOTICE)。
+
+## 反馈
+
+你会如何比较同类任务？欢迎用公开数据或虚构的小例子反馈。请勿提交内部轨迹、人员信息或非公开成绩。 [项目反馈区](https://github.com/tryu-ai/first-three/issues)
